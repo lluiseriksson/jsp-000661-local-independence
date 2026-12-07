@@ -1,0 +1,17 @@
+name = "jsp000661"
+version = "0.1.0"
+keywords = ["math", "lean4", "combinatorics", "graph-theory", "erdos-804", "alon-sudakov"]
+defaultTargets = ["Jsp000661"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "Jsp000661"
